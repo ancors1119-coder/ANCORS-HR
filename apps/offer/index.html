@@ -906,6 +906,13 @@
       return json.result;
     }
 
+    // 서명 완료 메일 다시 받기(회사 서버가 담당자 메일로 보냄)
+    async function resendSignedMail(id) {
+      const res = await fetch(`${workerBase()}/mail/${id}`, { method: "POST", headers: { Authorization: `Bearer ${await ANCORS.token()}` } });
+      const json = await res.json().catch(() => ({}));
+      if (!json.ok) throw new Error(json.error || "메일을 보내지 못했습니다. 잠시 뒤 다시 시도해 주세요.");
+    }
+
     function joinDateText(dateValue) {
       if (!dateValue) return "";
       const [y, m, d] = dateValue.split("-").map(Number);
@@ -1110,7 +1117,14 @@
                 b.disabled = false;
               }
             });
-            tr.lastElementChild.appendChild(b);
+            const m = document.createElement("button");
+            b.style.whiteSpace = m.style.whiteSpace = "nowrap"; m.style.marginTop = "4px"; m.type = "button"; m.textContent = "메일"; m.title = "서명 완료 메일 다시 받기";
+            m.addEventListener("click", async () => {
+              m.disabled = true; statusEl.textContent = "메일을 보내는 중...";
+              try { await resendSignedMail(d.documentId); statusEl.textContent = `서명 완료 메일을 보냈습니다: ${d.name}`; }
+              catch (err) { statusEl.textContent = "오류: " + err.message; } finally { m.disabled = false; }
+            });
+            tr.lastElementChild.append(b, m);
           }
           tbody.appendChild(tr);
         });
