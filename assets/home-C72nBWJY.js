@@ -1,4 +1,4 @@
-import{A as e,C as t,D as n,E as r,F as i,M as a,O as o,P as s,S as c,T as l,_ as u,b as d,d as f,h as p,j as m,k as h,l as g,m as _,p as v,u as y,v as b,w as x,x as ee,y as te}from"./apps-B-Uweb3s.js";var ne={name:`관리직-오산`,jobGroup:`관리직`,site:`오산`,active:!0,tasks:[{key:`day1-guide`,dday:0,title:`근무 기본 안내 읽기(장소·시간·연락처)`,type:`read`,assignee:`hire`,probationOnly:!1,body:`■ 근무 장소·출입: 오산 · 사원증으로 출입(사원증이 나오기 전에는 지문 등록)
+import{A as e,C as t,D as n,E as r,F as i,M as a,O as o,P as s,S as c,T as l,_ as u,b as d,d as f,h as p,j as m,k as h,l as g,m as _,p as v,u as y,v as b,w as x,x as ee,y as te}from"./apps-BeWXLr7T.js";var ne={name:`관리직-오산`,jobGroup:`관리직`,site:`오산`,active:!0,tasks:[{key:`day1-guide`,dday:0,title:`근무 기본 안내 읽기(장소·시간·연락처)`,type:`read`,assignee:`hire`,probationOnly:!1,body:`■ 근무 장소·출입: 오산 · 사원증으로 출입(사원증이 나오기 전에는 지문 등록)
 ■ 근무시간·휴게: 08:30~17:30 · 점심 12:00~13:00
 ■ 주차: 회사 인근 주차장(가장동 389-6)
 ■ 첫날 출퇴근: 오늘 지문을 등록합니다. 첫 출근은 등록 전이라 인터폰 등으로 들어와도 정규 근무시간으로 처리하고, 오늘 퇴근부터 지문으로 퇴근 체크해 주세요.
