@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ANCORS 오퍼레터</title>
-  <style>:root{--ink:#1f2937;--muted:#6b7280;--line:#d8dee8;--soft:#f4f7fb;--brand:#1f3a5f;--white:#fff}*{box-sizing:border-box}body{color:var(--ink);background:#eef2f7;margin:0;font-family:Malgun Gothic,Apple SD Gothic Neo,Arial,sans-serif;line-height:1.55}button,input,select,textarea{font:inherit}.app{grid-template-columns:minmax(330px,430px) minmax(0,1fr);min-height:100vh;display:grid}.editor{background:var(--white);border-right:1px solid var(--line);padding:22px;overflow:auto}.editor h1{color:var(--brand);letter-spacing:0;margin:0 0 4px;font-size:22px}.editor p{color:var(--muted);margin:0 0 18px;font-size:14px}.field-group{border-top:1px solid var(--line);margin:18px 0 24px;padding-top:18px}.field-group h2{color:var(--brand);margin:0 0 12px;font-size:15px}details.field-group{border-top:1px solid var(--line);margin:0;padding:0}details.field-group>summary{color:var(--brand);cursor:pointer;-webkit-user-select:none;user-select:none;align-items:center;gap:8px;padding:14px 0;font-size:15px;font-weight:700;list-style:none;display:flex}details.field-group>summary::-webkit-details-marker{display:none}details.field-group>summary:before{content:"▸";width:12px;color:var(--muted);font-size:13px;transition:transform .15s}details.field-group[open]>summary:before{transform:rotate(90deg)}details.field-group>summary small{color:var(--muted);font-size:12px;font-weight:400}details.field-group>summary+*{margin-top:0}details.field-group>:last-child{margin-bottom:20px}.editor>details:last-of-type{border-bottom:1px solid var(--line);margin-bottom:14px}.badge{border-radius:999px;margin-left:auto;padding:2px 8px;font-size:11px;font-weight:700}.badge.test{color:#92400e;background:#fde68a}.badge.live{color:#065f46;background:#d1fae5}.bulk-generate-btn.secondary{color:var(--brand);background:#e7eef7}label{color:#374151;margin:12px 0 5px;font-size:13px;font-weight:700;display:block}input,select,textarea{width:100%;color:var(--ink);background:#fff;border:1px solid #cfd7e3;border-radius:6px;outline:none;padding:9px 10px}input:focus,select:focus,textarea:focus{border-color:#2f6f8f;box-shadow:0 0 0 3px #2f6f8f26}textarea{resize:vertical;min-height:96px}.date-row{grid-template-columns:minmax(0,1fr) 120px;gap:8px;display:grid}.actions{border-top:1px solid var(--line);background:#fffffff2;grid-template-columns:1fr 1fr;gap:8px;margin:0 -22px -22px;padding:14px 22px 18px;display:grid;position:sticky;bottom:0}.actions button{color:#fff;background:var(--brand);cursor:pointer;border:0;border-radius:6px;padding:10px 12px;font-weight:700}.actions button.secondary{color:var(--brand);background:#e7eef7}.workspace{min-width:0;padding:24px;overflow:auto}.preview-title{max-width:210mm;color:var(--muted);justify-content:space-between;align-items:center;margin:0 auto 16px;font-size:13px;font-weight:700;display:flex}.document{max-width:210mm;margin:0 auto}.page{background:#fff;width:210mm;min-height:297mm;margin:0 auto 18px;padding:23mm 24mm 20mm;position:relative;box-shadow:0 10px 30px #0f172a24}.bulk-table{border-collapse:collapse;width:100%;margin-bottom:10px;font-size:12px}.bulk-table th,.bulk-table td{border:1px solid #cfd7e3;padding:4px}.bulk-table th{white-space:nowrap;background:#f2f5f9;font-size:11px}.bulk-table input{border:1px solid #dfe5ee;width:100%;padding:4px 5px;font-size:12px}.bulk-table button{color:var(--brand);cursor:pointer;background:#e7eef7;border:0;border-radius:4px;padding:5px 8px;font-size:11px}.bulk-row-actions{gap:6px;margin-bottom:10px;display:flex}.bulk-row-actions button{color:var(--brand);cursor:pointer;background:#e7eef7;border:0;border-radius:6px;flex:1;padding:8px 10px;font-size:12px;font-weight:700}.bulk-generate-btn{background:var(--brand);color:#fff;cursor:pointer;border:0;border-radius:6px;width:100%;margin-top:6px;padding:10px 12px;font-weight:700}.bulk-status{color:var(--muted);min-height:16px;margin-top:8px;font-size:12px}.bulk-file-input{background:#fbfcfe;border:1px dashed #cfd7e3;border-radius:6px;width:100%;padding:9px 10px;font-size:13px}.page{--red:#e4241b;--navy:#1f3a5f;color:#1f2937;padding:16mm 20mm 22mm}.topbar{background:var(--red);height:7px;margin:-16mm -20mm 9mm}.letterhead{border-bottom:2px solid var(--red);justify-content:space-between;align-items:flex-end;padding-bottom:8px;display:flex}.letterhead img{height:9.5mm;display:block}.letterhead .company-kr{color:#6b7280;text-align:right;font-size:10.5px;line-height:1.5}.letterhead .company-kr b{color:#111827;font-size:12px;display:block}.doc-head{margin:12mm 0 7mm}.doc-title{color:#111827;letter-spacing:-.5px;margin:0;font-size:26px;font-weight:800}.doc-title small{color:#9ca3af;letter-spacing:1px;margin-left:8px;font-size:13px;font-weight:600}.doc-greeting{color:#4b5563;margin:6px 0 0;font-size:13.5px}.condition-table{border-collapse:collapse;border-top:2px solid var(--navy);border-bottom:1px solid var(--navy);width:100%;font-size:13.5px}.condition-table th,.condition-table td{vertical-align:middle;text-align:left;border-bottom:1px solid #e3e8ef;padding:9px 12px}.condition-table th{width:120px;color:var(--navy);background:#f5f7fa;font-weight:700}.condition-table tr.key td{color:#111827;font-weight:700}.doc-section-title{color:var(--navy);align-items:center;gap:8px;margin:22px 0 8px;font-size:13.5px;font-weight:800;display:flex}.doc-section-title:before{content:"";background:var(--red);border-radius:2px;width:4px;height:14px}.notes{color:#374151;background:#f8fafc;border-radius:6px;margin:0;padding:10px 14px 10px 30px;font-size:12.5px}.notes li{margin:0 0 4px}.signature-box{border:1px solid #cfd7e3;border-radius:6px;margin-top:22px;padding:16px 18px;font-size:13.5px}.doc-copy{margin:0 0 8px;font-size:13.5px}.signature-row{gap:24px;margin-top:14px;display:flex}.signature-row span{white-space:nowrap;color:#374151;flex:1}.welfare-intro{color:#4b5563;margin:0 0 14px;font-size:13.5px}.welfare-grid{grid-template-columns:1fr 1fr;gap:10px;display:grid}.welfare-card{border:1px solid #e3e8ef;border-top:3px solid var(--navy);background:#fff;border-radius:6px;padding:12px 14px 10px}.welfare-card h3{color:var(--navy);margin:0 0 8px;font-size:13px;font-weight:800}.welfare-card ul{color:#374151;margin:0;padding-left:16px;font-size:12.5px}.welfare-card li{margin:0 0 4px}.footer{color:#6b7280;text-align:center;border-top:1px solid #e3e8ef;padding-top:8px;font-size:11px;line-height:1.6;position:absolute;bottom:12mm;left:20mm;right:20mm}.footer strong{color:#111827;margin-bottom:2px;font-size:13px;display:block}.pdf-export .page{width:210mm;height:296.5mm;min-height:296.5mm;box-shadow:none;margin:0}@media (width<=1100px){.app{display:block}.editor{border-right:0;border-bottom:1px solid var(--line)}.date-row{grid-template-columns:1fr}.page{width:100%;min-height:auto}}@media print{@page{size:A4;margin:0}body{background:#fff}.editor,.preview-title{display:none!important}.app,.workspace,.document{max-width:none;margin:0;padding:0;display:block}.page{width:210mm;height:297mm;min-height:297mm;box-shadow:none;margin:0}}</style>
+  <style>:root{--ink:#1f2937;--muted:#6b7280;--line:#d8dee8;--soft:#f4f7fb;--brand:#1f3a5f;--white:#fff}*{box-sizing:border-box}body{color:var(--ink);background:#eef2f7;margin:0;font-family:Malgun Gothic,Apple SD Gothic Neo,Arial,sans-serif;line-height:1.55}button,input,select,textarea{font:inherit}.app{grid-template-columns:minmax(330px,430px) minmax(0,1fr);min-height:100vh;display:grid}.editor{background:var(--white);border-right:1px solid var(--line);padding:22px;overflow:auto}.editor h1{color:var(--brand);letter-spacing:0;margin:0 0 4px;font-size:22px}.editor p{color:var(--muted);margin:0 0 18px;font-size:14px}.field-group{border-top:1px solid var(--line);margin:18px 0 24px;padding-top:18px}.field-group h2{color:var(--brand);margin:0 0 12px;font-size:15px}details.field-group{border-top:1px solid var(--line);margin:0;padding:0}details.field-group>summary{color:var(--brand);cursor:pointer;-webkit-user-select:none;user-select:none;align-items:center;gap:8px;padding:14px 0;font-size:15px;font-weight:700;list-style:none;display:flex}details.field-group>summary::-webkit-details-marker{display:none}details.field-group>summary:before{content:"▸";width:12px;color:var(--muted);font-size:13px;transition:transform .15s}details.field-group[open]>summary:before{transform:rotate(90deg)}details.field-group>summary small{color:var(--muted);font-size:12px;font-weight:400}details.field-group>summary+*{margin-top:0}details.field-group>:last-child{margin-bottom:20px}.editor>details:last-of-type{border-bottom:1px solid var(--line);margin-bottom:14px}.badge{border-radius:999px;margin-left:auto;padding:2px 8px;font-size:11px;font-weight:700}.badge.test{color:#92400e;background:#fde68a}.badge.live{color:#065f46;background:#d1fae5}.bulk-generate-btn.secondary{color:var(--brand);background:#e7eef7}label{color:#374151;margin:12px 0 5px;font-size:13px;font-weight:700;display:block}input,select,textarea{width:100%;color:var(--ink);background:#fff;border:1px solid #cfd7e3;border-radius:6px;outline:none;padding:9px 10px}input:focus,select:focus,textarea:focus{border-color:#2f6f8f;box-shadow:0 0 0 3px #2f6f8f26}textarea{resize:vertical;min-height:96px}.date-row{grid-template-columns:minmax(0,1fr) 120px;gap:8px;display:grid}.actions{border-top:1px solid var(--line);background:#fffffff2;grid-template-columns:1fr 1fr;gap:8px;margin:0 -22px -22px;padding:14px 22px 18px;display:grid;position:sticky;bottom:0}.actions button{color:#fff;background:var(--brand);cursor:pointer;border:0;border-radius:6px;padding:10px 12px;font-weight:700}.actions button.secondary{color:var(--brand);background:#e7eef7}.workspace{min-width:0;padding:24px;overflow:auto}.preview-title{max-width:210mm;color:var(--muted);justify-content:space-between;align-items:center;margin:0 auto 16px;font-size:13px;font-weight:700;display:flex}.document{max-width:210mm;margin:0 auto}.page{background:#fff;width:210mm;min-height:297mm;margin:0 auto 18px;padding:23mm 24mm 20mm;position:relative;box-shadow:0 10px 30px #0f172a24}.bulk-table{border-collapse:collapse;width:100%;margin-bottom:10px;font-size:12px}.bulk-table th,.bulk-table td{border:1px solid #cfd7e3;padding:4px}.bulk-table th{white-space:nowrap;background:#f2f5f9;font-size:11px}.bulk-table input{border:1px solid #dfe5ee;width:100%;padding:4px 5px;font-size:12px}.bulk-table button{color:var(--brand);cursor:pointer;background:#e7eef7;border:0;border-radius:4px;padding:5px 8px;font-size:11px}.bulk-row-actions{gap:6px;margin-bottom:10px;display:flex}.bulk-row-actions button{color:var(--brand);cursor:pointer;background:#e7eef7;border:0;border-radius:6px;flex:1;padding:8px 10px;font-size:12px;font-weight:700}.bulk-generate-btn{background:var(--brand);color:#fff;cursor:pointer;border:0;border-radius:6px;width:100%;margin-top:6px;padding:10px 12px;font-weight:700}#toast{z-index:1000;color:#fff;opacity:0;visibility:hidden;background:#1f2937;border-radius:8px;max-width:min(560px,100vw - 32px);padding:14px 22px;font-size:16px;font-weight:700;line-height:1.5;transition:opacity .15s,transform .15s,visibility .15s;position:fixed;bottom:32px;left:50%;transform:translate(-50%,8px)}#toast.on{opacity:1;visibility:visible;transform:translate(-50%)}#toast.bad{background:#c41e22}@media print{#toast{display:none}}.bulk-status{color:var(--muted);min-height:16px;margin-top:8px;font-size:12px}.bulk-file-input{background:#fbfcfe;border:1px dashed #cfd7e3;border-radius:6px;width:100%;padding:9px 10px;font-size:13px}.page{--red:#e4241b;--navy:#1f3a5f;color:#1f2937;padding:16mm 20mm 22mm}.topbar{background:var(--red);height:7px;margin:-16mm -20mm 9mm}.letterhead{border-bottom:2px solid var(--red);justify-content:space-between;align-items:flex-end;padding-bottom:8px;display:flex}.letterhead img{height:9.5mm;display:block}.letterhead .company-kr{color:#6b7280;text-align:right;font-size:10.5px;line-height:1.5}.letterhead .company-kr b{color:#111827;font-size:12px;display:block}.doc-head{margin:12mm 0 7mm}.doc-title{color:#111827;letter-spacing:-.5px;margin:0;font-size:26px;font-weight:800}.doc-title small{color:#9ca3af;letter-spacing:1px;margin-left:8px;font-size:13px;font-weight:600}.doc-greeting{color:#4b5563;margin:6px 0 0;font-size:13.5px}.condition-table{border-collapse:collapse;border-top:2px solid var(--navy);border-bottom:1px solid var(--navy);width:100%;font-size:13.5px}.condition-table th,.condition-table td{vertical-align:middle;text-align:left;border-bottom:1px solid #e3e8ef;padding:9px 12px}.condition-table th{width:120px;color:var(--navy);background:#f5f7fa;font-weight:700}.condition-table tr.key td{color:#111827;font-weight:700}.doc-section-title{color:var(--navy);align-items:center;gap:8px;margin:22px 0 8px;font-size:13.5px;font-weight:800;display:flex}.doc-section-title:before{content:"";background:var(--red);border-radius:2px;width:4px;height:14px}.notes{color:#374151;background:#f8fafc;border-radius:6px;margin:0;padding:10px 14px 10px 30px;font-size:12.5px}.notes li{margin:0 0 4px}.signature-box{border:1px solid #cfd7e3;border-radius:6px;margin-top:22px;padding:16px 18px;font-size:13.5px}.doc-copy{margin:0 0 8px;font-size:13.5px}.signature-row{gap:24px;margin-top:14px;display:flex}.signature-row span{white-space:nowrap;color:#374151;flex:1}.welfare-intro{color:#4b5563;margin:0 0 14px;font-size:13.5px}.welfare-grid{grid-template-columns:1fr 1fr;gap:10px;display:grid}.welfare-card{border:1px solid #e3e8ef;border-top:3px solid var(--navy);background:#fff;border-radius:6px;padding:12px 14px 10px}.welfare-card h3{color:var(--navy);margin:0 0 8px;font-size:13px;font-weight:800}.welfare-card ul{color:#374151;margin:0;padding-left:16px;font-size:12.5px}.welfare-card li{margin:0 0 4px}.footer{color:#6b7280;text-align:center;border-top:1px solid #e3e8ef;padding-top:8px;font-size:11px;line-height:1.6;position:absolute;bottom:12mm;left:20mm;right:20mm}.footer strong{color:#111827;margin-bottom:2px;font-size:13px;display:block}.pdf-export .page{width:210mm;height:296.5mm;min-height:296.5mm;box-shadow:none;margin:0}@media (width<=1100px){.app{display:block}.editor{border-right:0;border-bottom:1px solid var(--line)}.date-row{grid-template-columns:1fr}.page{width:100%;min-height:auto}}@media print{@page{size:A4;margin:0}body{background:#fff}.editor,.preview-title{display:none!important}.app,.workspace,.document{max-width:none;margin:0;padding:0;display:block}.page{width:210mm;height:297mm;min-height:297mm;box-shadow:none;margin:0}}</style>
 <meta name="ancors-app" content="offer">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>html:not(.ancors-in) body{visibility:hidden}</style>
@@ -106,6 +106,7 @@
 
       <details class="field-group">
         <summary>5. 문서 고정 문구 <small>거의 안 바뀜</small></summary>
+        <p style="margin:0 0 6px;color:var(--muted);font-size:13px;">고치면 서명 링크에도 그대로 들어갑니다. 대표번호·회사명·주소·대표이사는 양식에 인쇄되어 있어 링크에서는 바뀌지 않습니다.</p>
         <label for="greeting">인사말 (제목 아래 한 줄)</label>
         <input id="greeting" value="귀하의 입사를 진심으로 환영하며, 아래와 같이 채용 조건을 안내드립니다.">
 
@@ -831,7 +832,7 @@
     });
 
     // ---------- 유캔싸인 전자서명 발송 ----------
-    const UCANSIGN_TEMPLATE = "채용 오퍼레터";
+    const UCANSIGN_TEMPLATE = "채용 오퍼레터", UCANSIGN_TEMPLATE_TEXT = "채용 오퍼레터 (문구 수정)"; // 문구 칸이 있는 양식이 있으면 그것을 쓴다
     // 편집기 필드 → 유캔싸인 템플릿 필드이름 (템플릿 필드이름이 기본값 "텍스트"면 위→아래 순서로 매핑)
     const UCANSIGN_FIELDS = [
       ["candidateName", "성명"],
@@ -841,6 +842,44 @@
       ["joinDate", "입사예정일"],
       ["workplace", "근무지"]
     ];
+    // 링크에 넣을 수 있는 고정 문구: [입력칸, 양식 필드이름, 최대 줄 수, 한 줄 폭(글자 크기의 배수), 줄머리 점]
+    // 줄 수·폭은 유캔싸인 양식 "채용 오퍼레터 (문구 수정)"의 칸 크기와 맞춘 값이다. 양식의 칸을 바꾸면 여기도 바꾼다.
+    const UCANSIGN_TEXTS = [
+      ["greeting", "인사말", 1, 46], ["employmentType", "고용형태", 1, 29], ["bonus", "성과급", 1, 29], ["submitDocs", "제출서류", 1, 29],
+      ["noticeItems", "유의사항", 6, 47, true], ["welfareIntro", "복리후생소개", 2, 46],
+      ["healthBenefits", "건강안전", 10, 22, true], ["lifeBenefits", "보상생활", 10, 22, true],
+      ["leaveBenefits", "근무휴가", 10, 22, true], ["cultureBenefits", "조직문화", 10, 22, true], ["extraNotes", "기타사항", 11, 47, true]
+    ];
+    // 양식에 인쇄되어 있어 링크에서는 못 바꾸는 회사 정보
+    const UCANSIGN_PRINTED = ["phone", "companyName", "footerCompany", "companyAddress", "ceoName"];
+
+    const labelOf = (id) => document.querySelector(`label[for="${id}"]`).firstChild.textContent.trim();
+    const changed = (id, data) => { const t = (s) => s.split("\n").map((l) => l.trim()).filter(Boolean).join("\n"); return t(data[id] || "") !== t(document.querySelector("#" + id).defaultValue); };
+    const charWidth = (c) => /[\u1100-\uffff]/.test(c) ? 0.93 : /[ .,:;'|!()\/·-]/.test(c) ? 0.36 : /[A-Z%@MW]/.test(c) ? 0.72 : 0.58;
+    // 칸 폭에 맞춰 직접 줄을 나눈다. 넘치면 잘린 채로 나가지 않도록 멈춘다.
+    function fitText(id, text, maxLines, width, bullet) {
+      const out = [];
+      for (const line of text.split("\n").map((l) => l.trim()).filter(Boolean)) {
+        if (bullet && out.length) out.push(""); // 유캔싸인은 줄 간격이 좁아 항목 사이를 한 줄 띄운다
+        let row = bullet ? "• " : "", used = bullet ? 0.9 : 0;
+        for (const word of line.split(/(?<= )/)) {
+          const w = [...word].reduce((n, c) => n + charWidth(c), 0);
+          if (used + w - (word.endsWith(" ") ? 0.36 : 0) > width && row.trim() && row !== "• ") { out.push(row.trimEnd()); row = bullet ? "   " : ""; used = bullet ? 0.9 : 0; }
+          for (const c of word) { if (used + charWidth(c) > width && c !== " ") { out.push(row.trimEnd()); row = bullet ? "   " : ""; used = bullet ? 0.9 : 0; } row += c; used += charWidth(c); }
+        }
+        out.push(row.trimEnd());
+      }
+      if (out.length > maxLines) throw new Error(`'${labelOf(id)}'이(가) 길어 서명 문서의 칸을 넘칩니다. ${maxLines === 1 ? "한 줄에 들어가게" : "항목 수나 글자 수를"} 줄여 주세요.`);
+      return out.join("\n");
+    }
+
+    // 화면 아래 알림. 어디를 보고 있든 눌린 결과가 보이게 한다.
+    let toastTimer;
+    function toast(text, bad) {
+      const el = document.querySelector("#toast");
+      el.textContent = text; el.className = bad ? "on bad" : "on";
+      clearTimeout(toastTimer); toastTimer = setTimeout(() => { el.className = ""; }, bad ? 6000 : 2600);
+    }
 
     // 유캔싸인 API 키는 Worker(서버)에만 있다. 편집기는 팀 비밀번호로 Worker의 /api/ 중계를 부른다 (2026-11-03~)
     const DEFAULT_WORKER = "";
@@ -928,7 +967,7 @@
       const token = await ucansignToken();
       const mode = ucansignMode();
       const list = (await ucansign("GET", `/templates?name=${encodeURIComponent(UCANSIGN_TEMPLATE)}`, undefined, token)).list;
-      const tmpl = list.find((t) => t.name === UCANSIGN_TEMPLATE);
+      const tmpl = list.find((t) => t.name === UCANSIGN_TEMPLATE_TEXT) || list.find((t) => t.name === UCANSIGN_TEMPLATE);
       if (!tmpl) throw new Error(`유캔싸인에 템플릿 "${UCANSIGN_TEMPLATE}" 이 없습니다.`);
       const detail = await ucansign("GET", `/templates/${tmpl.documentId}`, undefined, token);
       const inputs = (detail.requesterInputs || []).filter((f) => f.fieldType === "text");
@@ -949,6 +988,12 @@
           const fields = UCANSIGN_FIELDS.map(([key, name], i) =>
             byPosition ? { fieldId: byPosition[i].fieldId, value: values[key] || "" } : { fieldName: name, value: values[key] || "" }
           );
+          const printed = UCANSIGN_PRINTED.filter((id) => changed(id, data));
+          for (const [id, name, lines, width, bullet] of UCANSIGN_TEXTS) {
+            if (names.has(name)) fields.push({ fieldName: name, value: fitText(id, data[id] || "", lines, width, bullet) });
+            else if (changed(id, data)) printed.push(id);
+          }
+          if (printed.length) throw new Error(`고친 문구 가운데 링크에 반영되지 않는 것이 있어 만들지 않았습니다: ${printed.map(labelOf).join(", ")}. 원래 문구로 되돌리거나 'PDF 저장/인쇄'를 쓰세요.`);
           const doc = await ucansign("POST", `/templates/${tmpl.documentId}`, {
             documentName: offerLetterBaseName(data.candidateName || ""),  // 서명일은 생성 시점에 모르므로 완료본 파일명에 붙임
             configExpireMinute: 7 * 24 * 60,
@@ -985,13 +1030,25 @@
         if (link) {
           document.querySelector("#ucansignLink").value = link;
           resultEl.style.display = "block";
+          madeFrom = JSON.stringify(collectFormValues());
         }
+        toast(link ? "서명 링크를 만들었습니다" : "서명 요청을 보냈습니다");
       } catch (err) {
         console.error(err);
         statusEl.textContent = "오류: " + err.message;
+        toast(err.message, true);
       } finally {
         btn.disabled = false;
       }
+    });
+
+    // 링크를 만든 뒤 내용을 고치면 이미 만든 링크에는 들어가지 않는다는 것을 알린다
+    let madeFrom = "";
+    document.querySelector(".editor").addEventListener("input", () => {
+      if (!madeFrom || JSON.stringify(collectFormValues()) === madeFrom) return;
+      madeFrom = "";
+      document.querySelector("#ucansignResult").style.display = "none";
+      document.querySelector("#ucansignStatus").textContent = "내용을 고쳤습니다. 이미 만든 링크에는 반영되지 않으니 서명 요청을 다시 생성해 주세요.";
     });
 
     document.querySelector("#bulkUcansignBtn").addEventListener("click", async () => {
@@ -1043,6 +1100,7 @@
 
     // 서식(HTML) + 일반 텍스트를 같이 복사 → 메일 편집기에 붙이면 바로 클릭 가능한 하이퍼링크가 됨
     document.querySelector("#ucansignCopyBtn").addEventListener("click", async () => {
+      const copied = () => { const b = document.querySelector("#ucansignCopyBtn"); toast("링크를 복사했습니다"); b.textContent = "복사했습니다 ✓"; setTimeout(() => { b.textContent = "링크 복사"; }, 2600); };
       const text = document.querySelector("#ucansignLink").value;
       const lines = text.split("\n").filter(Boolean).map((line) => {
         const [name, email, url] = line.includes("\t") ? line.split("\t") : ["", "", line];
@@ -1057,13 +1115,16 @@
           "text/plain": new Blob([text], { type: "text/plain" })
         })]);
         statusEl.textContent = "복사됨 — 메일 본문에 붙여넣으면 클릭 가능한 링크로 들어갑니다.";
+        copied();
       } catch (e) {
         try {
           await navigator.clipboard.writeText(text);
+          copied();
           statusEl.textContent = "복사됨(텍스트) — 붙여넣은 뒤 링크 끝에서 Enter를 치면 하이퍼링크로 바뀝니다.";
         } catch (e2) {
           document.querySelector("#ucansignLink").select();
-          document.execCommand("copy");
+          if (!document.execCommand("copy")) { statusEl.textContent = "복사하지 못했습니다. 위 주소를 선택해 Ctrl+C로 복사해 주세요."; toast(statusEl.textContent, true); return; }
+          copied();
           statusEl.textContent = "복사됨(텍스트) — 붙여넣은 뒤 링크 끝에서 Enter를 치면 하이퍼링크로 바뀝니다.";
         }
       }
@@ -1139,5 +1200,6 @@
 
     render();
   </script>
+  <div id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
