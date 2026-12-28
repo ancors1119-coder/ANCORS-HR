@@ -11,9 +11,9 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>html:not(.ancors-in) body{visibility:hidden}</style>
 <script>document.documentElement.classList.add("app-edu");window.ANCORS={offerUrl:"https://ancors-offer.ancors.workers.dev",eduUrl:"https://ancors-edu.ancors.workers.dev"};ANCORS.ready=new Promise((r)=>ANCORS.enter=r);ANCORS.token=async()=>(await ANCORS.ready).getIdToken();</script>
-  <script type="module" crossorigin src="/assets/apps-DdqH36pG.js"></script>
-  <script type="module" crossorigin src="/assets/gate-QzAr6klg.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/gate-CKLaQ6ky.css">
+  <script type="module" crossorigin src="/assets/apps-DTg2aZZG.js"></script>
+  <script type="module" crossorigin src="/assets/gate-CvJkRF4R.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/gate-BcYnvELX.css">
 </head>
 <body>
 <header class="topbar"><div class="ui-brand"><i>A</i><span>ANCORS</span><em>교육일지</em></div>
@@ -810,6 +810,8 @@ $("#adminToken").value = store.get("eduLog.adminToken") || P.adminToken || "";
 mj.id ||= P.mjId; mj.key ||= P.mjKey; mj.from ||= P.mjFrom;
 $("#workerUrl").addEventListener("change", storeSettings); // [저장] 안 누르고 × 로 닫아도 입력값 유지
 $("#adminToken").addEventListener("change", storeSettings);
+// 좁은 화면: A4 미리보기를 화면 폭에 맞게 줄인다(theme.css의 --z)
+new ResizeObserver(([e]) => $("#preview").style.setProperty("--z", Math.min(1, e.contentRect.width / 794).toFixed(3))).observe($("#preview"));
 $("#openSet").onclick = () => $("#setDlg").showModal();
 $("#openList").onclick = () => { $("#listDlg").showModal(); loadList(); };
 $("#setSave").onclick = saveSettings;
