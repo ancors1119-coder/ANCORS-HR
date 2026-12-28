@@ -9,9 +9,9 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>html:not(.ancors-in) body{visibility:hidden}</style>
 <script>document.documentElement.classList.add("app-resign", "app-offer");window.ANCORS={offerUrl:"https://ancors-offer.ancors.workers.dev",eduUrl:"https://ancors-edu.ancors.workers.dev"};ANCORS.ready=new Promise((r)=>ANCORS.enter=r);ANCORS.token=async()=>(await ANCORS.ready).getIdToken();</script>
-  <script type="module" crossorigin src="/assets/apps-DTg2aZZG.js"></script>
-  <script type="module" crossorigin src="/assets/gate-CvJkRF4R.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/gate-BcYnvELX.css">
+  <script type="module" crossorigin src="/assets/apps-CWC_Oh55.js"></script>
+  <script type="module" crossorigin src="/assets/gate-D_2GwAum.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/gate-_hALfkg5.css">
 </head>
 <body>
   <main class="app">
@@ -367,6 +367,8 @@
     refreshState();
     // 미제출 건만 이어서 열기. 제출 완료 건은 [3. 제출 현황]에서 열고, 시작은 빈 새 사직서
     if (draft && draft.curId) loadItem(draft.curId).then(() => cur && cur.sub && $("#newBtn").onclick()).catch(() => {});
+    // 좁은 화면: A4 미리보기를 화면 폭에 맞게 줄인다(theme.css의 --z). 인쇄·PDF에는 영향 없음
+    new ResizeObserver(([e]) => e.target.style.setProperty("--z", Math.min(1, e.contentRect.width / 794).toFixed(3))).observe(document.querySelector("#preview"));
   </script>
 </body>
 </html>
